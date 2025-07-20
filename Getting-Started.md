@@ -1,5 +1,3 @@
-# Getting Started with Myte
-
 Until stable versions are available, you can download and build Myte from source.
 
 ## Cloning the Repository
